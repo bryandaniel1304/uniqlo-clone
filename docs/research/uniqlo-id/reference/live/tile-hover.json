@@ -1,0 +1,104 @@
+{
+  "afterHover": {
+    "html": "<div class=\"product-tile ito-margin-bottom-32\"><div class=\"product-tile__carousel-wrapper\"><div><div><div class=\"swiper E481602-000-carousel carousel swiper-virtual swiper-initialized swiper-horizontal swiper-watch-progress\" data-testid=\"ITOCarousel\" data-product-id=\"E481602-000\" data-event-category=\"l1\" data-image-index=\"0\"><div class=\"swiper-wrapper\" style=\"transition-duration: 0ms; transition-delay: 0ms; transform: translate3d(-293.5px, 0px, 0px);\"><div class=\"swiper-slide swiper-slide-prev\" data-swiper-slide-index=\"5\" style=\"left: -0.5px; width: 294px;\"><div class=\"image image--ratio-3x4 ito-border-radius-0 ito-border-width-0\" data-testid=\"ITOImage\"><img alt=\"Jaket Parka Reversibel (Water-Repellent)\" data-src=\"https://image.uniqlo.com/UQ/ST3/id/imagesgoods/481602/item/idgoods_60_481602_3x4.jpg?width=300\" class=\"image__img\" loading=\"eager\"></div></div><div class=\"swiper-slide swiper-slide-visible swiper-slide-active\" data-swiper-slide-index=\"0\" style=\"left: -0.5px; width: 294px;\"><div class=\"image image--ratio-3x4 image--bg-none ito-border-radius-0 ito-border-width-0\" data-testid=\"ITOImage\"><img src=\"https://image.uniqlo.com/UQ/ST3/id/imagesgoods/481602/item/idgoods_77_481602_3x4.jpg?width=300\" alt=\"Jaket Parka Reversibel (Water-Repellent)\" class=\"image__img\" loading=\"eager\"></div></div><div class=\"swiper-slide swiper-slide-next\" data-swiper-slide-index=\"1\" style=\"left: -0.5px; width: 294px;\"><div class=\"image image--ratio-3x4 ito-border-radius-0 ito-border-width-0\" data-testid=\"ITOImage\"><img alt=\"Jaket Parka Reversibel (Water-Repellent)\" data-src=\"https://image.uniqlo.com/UQ/ST3/id/imagesgoods/481602/item/idgoods_09_481602_3x4.jpg?width=300\" class=\"image__img\" loading=\"eager\"></div></div><div class=\"swiper-slide\" data-swiper-slide-index=\"2\" style=\"left: -0.5px; width: 294px;\"><div class=\"image image--ratio-3x4 ito-border-radius-0 ito-border-width-0\" data-testid=\"ITOImage\"><img alt=\"Jaket Parka Reversibel (Water-Repellent)\" data-src=\"https://image.uniqlo.com/UQ/ST3/id/imagesgoods/481602/item/idgoods_10_481602_3x4.jpg?width=300\" class=\"image__img\" loading=\"eager\"></div></div></div><div class=\"carousel__navigation-btn-prev E481602-000-carousel__navigation-btn-prev carousel__navigation-btn\"><button class=\"button-icon button-icon--medium ito-border-width-0 ito-transparent-background-color ito-border-radius-0 ito-hover-transparent-background-color product-tile__swipeable-arrow-button productImgCarouselNavBtn\" target=\"_self\" data-testid=\"ITOButtonIcon\" tabindex=\"-1\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"none\" viewBox=\"0 0 24 24\" class=\"ito-primary-icon-color\"><path fill=\"#fff\" d=\"m15.766 21.5.992-.99-8.525-8.505 8.525-8.514-.992-.991-9.516 9.505z\"></path><path fill=\"currentColor\" d=\"m16.758 20.51.992-.991-7.533-7.514 7.533-7.524-.992-.99-8.524 8.514z\"></path></svg></button></div><div class=\"carousel__navigation-btn-next E481602-000-carousel__navigation-btn-next carousel__navigation-btn\"><button class=\"button-icon button-icon--medium ito-border-width-0 ito-transparent-background-color ito-border-radius-0 ito-hover-transparent-background-color product-tile__swipeable-arrow-button productImgCarouselNavBtn\" target=\"_self\" data-testid=\"ITOButtonIcon\" tabindex=\"-1\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"none\" viewBox=\"0 0 24 24\" class=\"ito-primary-icon-color\"><path fill=\"#fff\" d=\"m8.234 21.5-.992-.99 8.525-8.505-8.525-8.514.992-.991 9.516 9.505z\">",
+    "imgs": [
+      {
+        "src": "",
+        "nw": 0,
+        "cls": "image__img"
+      },
+      {
+        "src": "https://image.uniqlo.com/UQ/ST3/id/imagesgoods/481602/item/idgoods_77_481602_3x4.jpg?width=300",
+        "nw": 300,
+        "cls": "image__img"
+      },
+      {
+        "src": "",
+        "nw": 0,
+        "cls": "image__img"
+      },
+      {
+        "src": "",
+        "nw": 0,
+        "cls": "image__img"
+      },
+      {
+        "src": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481602/chip/goods_77_481602_chip.jpg?width=36",
+        "nw": 36,
+        "cls": "image__img"
+      },
+      {
+        "src": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481602/chip/goods_09_481602_chip.jpg?width=36",
+        "nw": 36,
+        "cls": "image__img"
+      },
+      {
+        "src": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481602/chip/goods_10_481602_chip.jpg?width=36",
+        "nw": 36,
+        "cls": "image__img"
+      },
+      {
+        "src": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481602/chip/goods_31_481602_chip.jpg?width=36",
+        "nw": 36,
+        "cls": "image__img"
+      },
+      {
+        "src": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481602/chip/goods_39_481602_chip.jpg?width=36",
+        "nw": 36,
+        "cls": "image__img"
+      },
+      {
+        "src": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481602/chip/goods_60_481602_chip.jpg?width=36",
+        "nw": 36,
+        "cls": "image__img"
+      }
+    ],
+    "buttons": [
+      {
+        "aria": null,
+        "cls": "button-icon button-icon--medium ito-border-width-0 ito-transparent-background-color ito-border-radius-0 ito-hover-transparent-background-color product-tile__swipeable-arrow-button productImgCarouselNavBtn",
+        "html": "<button class=\"button-icon button-icon--medium ito-border-width-0 ito-transparent-background-color ito-border-radius-0 ito-hover-transparent-background-color product-tile__swipeable-arrow-button productImgCarouselNavBtn\" target=\"_self\" data-testid=\"ITOButtonIcon\" tabindex=\"-1\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"none\" viewBox=\"0 0 24 24\" class=\"ito-primary-icon-color\"><path fill=\"#fff\" d=\"m15.766 21.5.992-.99-8.525-8.505 8.525-8.514-.992-.991-9"
+      },
+      {
+        "aria": null,
+        "cls": "button-icon button-icon--medium ito-border-width-0 ito-transparent-background-color ito-border-radius-0 ito-hover-transparent-background-color product-tile__swipeable-arrow-button productImgCarouselNavBtn",
+        "html": "<button class=\"button-icon button-icon--medium ito-border-width-0 ito-transparent-background-color ito-border-radius-0 ito-hover-transparent-background-color product-tile__swipeable-arrow-button productImgCarouselNavBtn\" target=\"_self\" data-testid=\"ITOButtonIcon\" tabindex=\"-1\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"none\" viewBox=\"0 0 24 24\" class=\"ito-primary-icon-color\"><path fill=\"#fff\" d=\"m8.234 21.5-.992-.99 8.525-8.505-8.525-8.514.992-.991 9."
+      },
+      {
+        "aria": null,
+        "cls": "chip ito-primary-background-color hover-ito-primary-background-color ito-gray500-border hover-ito-primary-border-color ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small image-chip-selected 09961547-chip-0",
+        "html": "<button class=\"chip ito-primary-background-color hover-ito-primary-background-color ito-gray500-border hover-ito-primary-border-color ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small image-chip-selected 09961547-chip-0\" tabindex=\"-1\" aria-disabled=\"false\" data-testid=\"ITOChip\" noimage=\"no-Image present\" aria-hidden=\"true\"><div class=\"image image--bg-none ito-border-radius-50-percent ito-border-width-0\" data-testid=\"ITOImage\" styl"
+      },
+      {
+        "aria": null,
+        "cls": "chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-1",
+        "html": "<button class=\"chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-1\" tabindex=\"-1\" aria-disabled=\"false\" data-testid=\"ITOChip\" noimage=\"no-Image present\" aria-hidden=\"true\"><div class=\"image image--bg-none ito-border-radius-50-percent ito-border-width-0\" data-testid=\"ITOImage\" style=\"width: 100%; height: 100%;\"><img src=\"https://image.uniqlo.com/UQ/ST3/AsianCommon/image"
+      },
+      {
+        "aria": null,
+        "cls": "chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-2",
+        "html": "<button class=\"chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-2\" tabindex=\"-1\" aria-disabled=\"false\" data-testid=\"ITOChip\" noimage=\"no-Image present\" aria-hidden=\"true\"><div class=\"image image--bg-none ito-border-radius-50-percent ito-border-width-0\" data-testid=\"ITOImage\" style=\"width: 100%; height: 100%;\"><img src=\"https://image.uniqlo.com/UQ/ST3/AsianCommon/image"
+      },
+      {
+        "aria": null,
+        "cls": "chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-3",
+        "html": "<button class=\"chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-3\" tabindex=\"-1\" aria-disabled=\"false\" data-testid=\"ITOChip\" noimage=\"no-Image present\" aria-hidden=\"true\"><div class=\"image image--bg-none ito-border-radius-50-percent ito-border-width-0\" data-testid=\"ITOImage\" style=\"width: 100%; height: 100%;\"><img src=\"https://image.uniqlo.com/UQ/ST3/AsianCommon/image"
+      },
+      {
+        "aria": null,
+        "cls": "chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-4",
+        "html": "<button class=\"chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-4\" tabindex=\"-1\" aria-disabled=\"false\" data-testid=\"ITOChip\" noimage=\"no-Image present\" aria-hidden=\"true\"><div class=\"image image--bg-none ito-border-radius-50-percent ito-border-width-0\" data-testid=\"ITOImage\" style=\"width: 100%; height: 100%;\"><img src=\"https://image.uniqlo.com/UQ/ST3/AsianCommon/image"
+      },
+      {
+        "aria": null,
+        "cls": "chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-5",
+        "html": "<button class=\"chip ito-gray500-border hover-ito-gray400-border ito-border-width-1 ito-border-radius-50-percent ito-padding-left-0 ito-padding-right-0 chip--small image-chip-small 09961547-chip-5\" tabindex=\"-1\" aria-disabled=\"false\" data-testid=\"ITOChip\" noimage=\"no-Image present\" aria-hidden=\"true\"><div class=\"image image--bg-none ito-border-radius-50-percent ito-border-width-0\" data-testid=\"ITOImage\" style=\"width: 100%; height: 100%;\"><img src=\"https://image.uniqlo.com/UQ/ST3/AsianCommon/image"
+      },
+      {
+        "aria": "Tambahkan ke wishlist",
+        "cls": "link button-reset link-button ito-padding-horizontal-0 ito-padding-vertical-0 button-toggle button-toggle--variant-icon",
+        "html": "<button class=\"link button-reset link-button ito-padding-horizontal-0 ito-padding-vertical-0 button-toggle button-toggle--variant-icon\" target=\"_self\" data-testid=\"ITOLink\" aria-label=\"Tambahkan ke wishlist\"><div class=\"content-alignment content-alignment--direction-column content-alignment--content-flex-start content-alignment--alignment-center content-alignment--flex-wrap-nowrap content-alignment--spacing-0\" data-testid=\"ITOContentAlignment\"><div class=\"button-toggle__icon-wrapper\"><svg xmlns="
+      }
+    ]
+  }
+}

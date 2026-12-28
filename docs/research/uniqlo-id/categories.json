@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "luaran",
+    "title": "Luaran",
+    "src": "images/categories/luaran.png",
+    "href": "/women/outerwear"
+  },
+  {
+    "slug": "t-shirt-sweat-fleece",
+    "title": "T-Shirt, Sweat, & Fleece",
+    "src": "images/categories/t-shirt-sweat-fleece.png",
+    "href": "/women/tops"
+  },
+  {
+    "slug": "kemeja-blus-polo",
+    "title": "Kemeja, Blus, & Polo",
+    "src": "images/categories/kemeja-blus-polo.png",
+    "href": "/women/shirts-and-blouses"
+  },
+  {
+    "slug": "sweater-cardigan",
+    "title": "Sweater & Cardigan",
+    "src": "images/categories/sweater-cardigan.png",
+    "href": "/women/sweaters-and-cardigans"
+  },
+  {
+    "slug": "celana",
+    "title": "Celana",
+    "src": "images/categories/celana.png",
+    "href": "/women/bottoms"
+  },
+  {
+    "slug": "rok-gaun",
+    "title": "Rok & Gaun",
+    "src": "images/categories/rok-gaun.png",
+    "href": "/women/skirts-and-dresses"
+  },
+  {
+    "slug": "loungewear",
+    "title": "Loungewear",
+    "src": "images/categories/loungewear.png",
+    "href": "/women/loungewear"
+  },
+  {
+    "slug": "dalaman",
+    "title": "Dalaman",
+    "src": "images/categories/dalaman.png",
+    "href": "/women/innerwear"
+  },
+  {
+    "slug": "modest-wear",
+    "title": "Modest Wear",
+    "src": "images/categories/modest-wear.png",
+    "href": "/women/modest-wear"
+  },
+  {
+    "slug": "aksesoris",
+    "title": "Aksesoris",
+    "src": "images/categories/aksesoris.png",
+    "href": "/women/accessories"
+  },
+  {
+    "slug": "heattech",
+    "title": "HEATTECH",
+    "src": "images/categories/heattech.png",
+    "href": "/women/heattech"
+  },
+  {
+    "slug": "airism",
+    "title": "AIRism",
+    "src": "images/categories/airism.png",
+    "href": "/women/airism"
+  },
+  {
+    "slug": "travel-essentials",
+    "title": "Travel Essentials",
+    "src": "images/categories/travel-essentials.png",
+    "href": "https://www.uniqlo.com/id/id/special-feature/winter-travel-essentials"
+  },
+  {
+    "slug": "special-collaborations",
+    "title": "Special Collaborations",
+    "src": "images/categories/special-collaborations.png",
+    "href": "/women/special-collaboration"
+  },
+  {
+    "slug": "ut-graphic-t-shirts",
+    "title": "UT Graphic T-Shirts",
+    "src": "images/categories/ut-graphic-t-shirts.png",
+    "href": "https://www.uniqlo.com/id/id/special-feature/ut/lineup"
+  },
+  {
+    "slug": "new-arrivals",
+    "title": "New Arrivals",
+    "src": "images/categories/new-arrivals.png",
+    "href": "https://www.uniqlo.com/id/id/feature/new/women"
+  },
+  {
+    "slug": "limited-offers",
+    "title": "Limited Offers",
+    "src": "images/categories/limited-offers.png",
+    "href": "https://www.uniqlo.com/id/id/feature/limited-offers/women"
+  },
+  {
+    "slug": "sale",
+    "title": "Sale ",
+    "src": "images/categories/sale.png",
+    "href": "https://www.uniqlo.com/id/id/feature/sale/women"
+  }
+]

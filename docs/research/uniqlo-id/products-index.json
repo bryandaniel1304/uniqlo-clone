@@ -1,0 +1,1306 @@
+[
+  {
+    "carousel": 1,
+    "productId": "E481602-000",
+    "name": "Jaket Parka Reversibel (Water-Repellent)",
+    "priceGroup": "00",
+    "href": "/id/id/products/E481602-000/00?colorDisplayCode=77",
+    "color": "77",
+    "src": "/sites/uniqlo-id/images/products/E481602-000-77.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL77",
+        "colorDisplayCode": "77",
+        "colorName": "PURPLE",
+        "src": "/sites/uniqlo-id/images/products/E481602-000-77.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E481602-000-77.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E481602-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E481602-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL10",
+        "colorDisplayCode": "10",
+        "colorName": "PINK",
+        "src": "/sites/uniqlo-id/images/products/E481602-000-10.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E481602-000-10.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL31",
+        "colorDisplayCode": "31",
+        "colorName": "BEIGE",
+        "src": "/sites/uniqlo-id/images/products/E481602-000-31.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E481602-000-31.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL39",
+        "colorDisplayCode": "39",
+        "colorName": "DARK BROWN",
+        "src": "/sites/uniqlo-id/images/products/E481602-000-39.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E481602-000-39.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL60",
+        "colorDisplayCode": "60",
+        "colorName": "LIGHT BLUE",
+        "src": "/sites/uniqlo-id/images/products/E481602-000-60.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E481602-000-60.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E481602-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E481602-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E481602-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E481602-000-3.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E481602-000-4.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E481602-000-5.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 1,
+    "productId": "E491661-000",
+    "name": "Jaket Trek Tahan Angin",
+    "priceGroup": "00",
+    "href": "/id/id/products/E491661-000/00?colorDisplayCode=09",
+    "color": "09",
+    "src": "/sites/uniqlo-id/images/products/E491661-000-09.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E491661-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491661-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL11",
+        "colorDisplayCode": "11",
+        "colorName": "PINK",
+        "src": "/sites/uniqlo-id/images/products/E491661-000-11.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491661-000-11.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL32",
+        "colorDisplayCode": "32",
+        "colorName": "BEIGE",
+        "src": "/sites/uniqlo-id/images/products/E491661-000-32.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491661-000-32.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL37",
+        "colorDisplayCode": "37",
+        "colorName": "BROWN",
+        "src": "/sites/uniqlo-id/images/products/E491661-000-37.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491661-000-37.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL69",
+        "colorDisplayCode": "69",
+        "colorName": "NAVY",
+        "src": "/sites/uniqlo-id/images/products/E491661-000-69.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491661-000-69.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491661-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491661-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491661-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491661-000-3.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491661-000-4.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491661-000-5.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 1,
+    "productId": "E487516-000",
+    "name": "Jaket Pendek Ritsleting",
+    "priceGroup": "00",
+    "href": "/id/id/products/E487516-000/00?colorDisplayCode=38",
+    "color": "38",
+    "src": "/sites/uniqlo-id/images/products/E487516-000-38.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL38",
+        "colorDisplayCode": "38",
+        "colorName": "DARK BROWN",
+        "src": "/sites/uniqlo-id/images/products/E487516-000-38.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E487516-000-38.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL30",
+        "colorDisplayCode": "30",
+        "colorName": "NATURAL",
+        "src": "/sites/uniqlo-id/images/products/E487516-000-30.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E487516-000-30.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E487516-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E487516-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E487516-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E487516-000-3.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E487516-000-4.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E487516-000-5.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E487516-000-7.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E487516-000-8.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 1,
+    "productId": "E491657-000",
+    "name": "Jaket Coverall Utilitas",
+    "priceGroup": "00",
+    "href": "/id/id/products/E491657-000/00?colorDisplayCode=12",
+    "color": "12",
+    "src": "/sites/uniqlo-id/images/products/E491657-000-12.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL12",
+        "colorDisplayCode": "12",
+        "colorName": "PINK",
+        "src": "/sites/uniqlo-id/images/products/E491657-000-12.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491657-000-12.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E491657-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491657-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL30",
+        "colorDisplayCode": "30",
+        "colorName": "NATURAL",
+        "src": "/sites/uniqlo-id/images/products/E491657-000-30.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491657-000-30.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491657-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491657-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491657-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491657-000-3.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491657-000-4.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491657-000-5.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 2,
+    "productId": "E484814-000",
+    "name": "Jeans EZY Lebar Lurus",
+    "priceGroup": "00",
+    "href": "/id/id/products/E484814-000/00?colorDisplayCode=64",
+    "color": "64",
+    "src": "/sites/uniqlo-id/images/products/E484814-000-64.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL64",
+        "colorDisplayCode": "64",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E484814-000-64.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E484814-000-64.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL07",
+        "colorDisplayCode": "07",
+        "colorName": "GRAY",
+        "src": "/sites/uniqlo-id/images/products/E484814-000-07.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E484814-000-07.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL66",
+        "colorDisplayCode": "66",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E484814-000-66.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E484814-000-66.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL69",
+        "colorDisplayCode": "69",
+        "colorName": "NAVY",
+        "src": "/sites/uniqlo-id/images/products/E484814-000-69.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E484814-000-69.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E484814-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E484814-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E484814-000-3.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 2,
+    "productId": "E491555-000",
+    "name": "Jeans Crop Barel Drapey",
+    "priceGroup": "00",
+    "href": "/id/id/products/E491555-000/00?colorDisplayCode=65",
+    "color": "65",
+    "src": "/sites/uniqlo-id/images/products/E491555-000-65.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL65",
+        "colorDisplayCode": "65",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E491555-000-65.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491555-000-65.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL08",
+        "colorDisplayCode": "08",
+        "colorName": "DARK GRAY",
+        "src": "/sites/uniqlo-id/images/products/E491555-000-08.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491555-000-08.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL30",
+        "colorDisplayCode": "30",
+        "colorName": "NATURAL",
+        "src": "/sites/uniqlo-id/images/products/E491555-000-30.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491555-000-30.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL62",
+        "colorDisplayCode": "62",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E491555-000-62.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491555-000-62.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491555-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491555-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491555-000-2.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 2,
+    "productId": "E480740-000",
+    "name": "Jeans Barrel Baggy - Panjang Reguler (70 cm)",
+    "priceGroup": "00",
+    "href": "/id/id/products/E480740-000/00?colorDisplayCode=12",
+    "color": "12",
+    "src": "/sites/uniqlo-id/images/products/E480740-000-12.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL12",
+        "colorDisplayCode": "12",
+        "colorName": "PINK",
+        "src": "/sites/uniqlo-id/images/products/E480740-000-12.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480740-000-12.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL00",
+        "colorDisplayCode": "00",
+        "colorName": "WHITE",
+        "src": "/sites/uniqlo-id/images/products/E480740-000-00.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480740-000-00.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL04",
+        "colorDisplayCode": "04",
+        "colorName": "GRAY",
+        "src": "/sites/uniqlo-id/images/products/E480740-000-04.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480740-000-04.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL50",
+        "colorDisplayCode": "50",
+        "colorName": "LIGHT GREEN",
+        "src": "/sites/uniqlo-id/images/products/E480740-000-50.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480740-000-50.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL60",
+        "colorDisplayCode": "60",
+        "colorName": "LIGHT BLUE",
+        "src": "/sites/uniqlo-id/images/products/E480740-000-60.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480740-000-60.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL67",
+        "colorDisplayCode": "67",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E480740-000-67.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480740-000-67.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL68",
+        "colorDisplayCode": "68",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E480740-000-68.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480740-000-68.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E480740-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E480740-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E480740-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E480740-000-3.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 2,
+    "productId": "E472485-000",
+    "name": "Celana Panjang Jeans Lebar (Baggy Jeans)",
+    "priceGroup": "00",
+    "href": "/id/id/products/E472485-000/00?colorDisplayCode=69",
+    "color": "69",
+    "src": "/sites/uniqlo-id/images/products/E472485-000-69.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL69",
+        "colorDisplayCode": "69",
+        "colorName": "NAVY",
+        "src": "/sites/uniqlo-id/images/products/E472485-000-69.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E472485-000-69.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL00",
+        "colorDisplayCode": "00",
+        "colorName": "WHITE",
+        "src": "/sites/uniqlo-id/images/products/E472485-000-00.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E472485-000-00.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E472485-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E472485-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL63",
+        "colorDisplayCode": "63",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E472485-000-63.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E472485-000-63.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E472485-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E472485-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E472485-000-2.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 3,
+    "productId": "E491384-000",
+    "name": "T-Shirt Mini",
+    "priceGroup": "00",
+    "href": "/id/id/products/E491384-000/00?colorDisplayCode=11",
+    "color": "11",
+    "src": "/sites/uniqlo-id/images/products/E491384-000-11.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL11",
+        "colorDisplayCode": "11",
+        "colorName": "PINK",
+        "src": "/sites/uniqlo-id/images/products/E491384-000-11.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491384-000-11.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E491384-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491384-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL60",
+        "colorDisplayCode": "60",
+        "colorName": "LIGHT BLUE",
+        "src": "/sites/uniqlo-id/images/products/E491384-000-60.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491384-000-60.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491384-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491384-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491384-000-2.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 3,
+    "productId": "E482662-000",
+    "name": "Bra Tanpa Kawat Rileks",
+    "priceGroup": "00",
+    "href": "/id/id/products/E482662-000/00?colorDisplayCode=12",
+    "color": "12",
+    "src": "/sites/uniqlo-id/images/products/E482662-000-12.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL12",
+        "colorDisplayCode": "12",
+        "colorName": "PINK",
+        "src": "/sites/uniqlo-id/images/products/E482662-000-12.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E482662-000-12.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL03",
+        "colorDisplayCode": "03",
+        "colorName": "GRAY",
+        "src": "/sites/uniqlo-id/images/products/E482662-000-03.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E482662-000-03.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E482662-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E482662-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL31",
+        "colorDisplayCode": "31",
+        "colorName": "BEIGE",
+        "src": "/sites/uniqlo-id/images/products/E482662-000-31.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E482662-000-31.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E482662-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E482662-000-1.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 3,
+    "productId": "E480966-000",
+    "name": "HEATTECH Ultra Hangat Pakaian Dalam Legging",
+    "priceGroup": "00",
+    "href": "/id/id/products/E480966-000/00?colorDisplayCode=09",
+    "color": "09",
+    "src": "/sites/uniqlo-id/images/products/E480966-000-09.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E480966-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480966-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL08",
+        "colorDisplayCode": "08",
+        "colorName": "DARK GRAY",
+        "src": "/sites/uniqlo-id/images/products/E480966-000-08.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480966-000-08.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL32",
+        "colorDisplayCode": "32",
+        "colorName": "BEIGE",
+        "src": "/sites/uniqlo-id/images/products/E480966-000-32.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E480966-000-32.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E480966-000-0.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 3,
+    "productId": "E469871-000",
+    "name": "PUFFTECH Jaket Parka",
+    "priceGroup": "00",
+    "href": "/id/id/products/E469871-000/00?colorDisplayCode=38",
+    "color": "38",
+    "src": "/sites/uniqlo-id/images/products/E469871-000-38.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL38",
+        "colorDisplayCode": "38",
+        "colorName": "DARK BROWN",
+        "src": "/sites/uniqlo-id/images/products/E469871-000-38.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E469871-000-38.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E469871-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E469871-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL11",
+        "colorDisplayCode": "11",
+        "colorName": "PINK",
+        "src": "/sites/uniqlo-id/images/products/E469871-000-11.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E469871-000-11.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL30",
+        "colorDisplayCode": "30",
+        "colorName": "NATURAL",
+        "src": "/sites/uniqlo-id/images/products/E469871-000-30.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E469871-000-30.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL60",
+        "colorDisplayCode": "60",
+        "colorName": "LIGHT BLUE",
+        "src": "/sites/uniqlo-id/images/products/E469871-000-60.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E469871-000-60.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL69",
+        "colorDisplayCode": "69",
+        "colorName": "NAVY",
+        "src": "/sites/uniqlo-id/images/products/E469871-000-69.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E469871-000-69.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL71",
+        "colorDisplayCode": "71",
+        "colorName": "PURPLE",
+        "src": "/sites/uniqlo-id/images/products/E469871-000-71.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E469871-000-71.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E469871-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E469871-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E469871-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E469871-000-3.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E469871-000-5.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 4,
+    "productId": "E491597-000",
+    "name": "Sweater Washable Proteksi Sinar UV Kerah Bulat",
+    "priceGroup": "00",
+    "href": "/id/id/products/E491597-000/00?colorDisplayCode=42",
+    "color": "42",
+    "src": "/sites/uniqlo-id/images/products/E491597-000-42.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL42",
+        "colorDisplayCode": "42",
+        "colorName": "YELLOW",
+        "src": "/sites/uniqlo-id/images/products/E491597-000-42.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491597-000-42.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL01",
+        "colorDisplayCode": "01",
+        "colorName": "OFF WHITE",
+        "src": "/sites/uniqlo-id/images/products/E491597-000-01.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491597-000-01.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E491597-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491597-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL63",
+        "colorDisplayCode": "63",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E491597-000-63.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491597-000-63.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL71",
+        "colorDisplayCode": "71",
+        "colorName": "PURPLE",
+        "src": "/sites/uniqlo-id/images/products/E491597-000-71.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491597-000-71.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491597-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491597-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491597-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491597-000-3.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 4,
+    "productId": "E493773-000",
+    "name": "Cardigan Pointelle Lengan Panjang (Motif)",
+    "priceGroup": "00",
+    "href": "/id/id/products/E493773-000/00?colorDisplayCode=01",
+    "color": "01",
+    "src": "/sites/uniqlo-id/images/products/E493773-000-01.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL01",
+        "colorDisplayCode": "01",
+        "colorName": "OFF WHITE",
+        "src": "/sites/uniqlo-id/images/products/E493773-000-01.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E493773-000-01.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL69",
+        "colorDisplayCode": "69",
+        "colorName": "NAVY",
+        "src": "/sites/uniqlo-id/images/products/E493773-000-69.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E493773-000-69.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E493773-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E493773-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E493773-000-2.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 4,
+    "productId": "E465484-000",
+    "name": "Cardigan Proteksi Sinar UV Kerah Bulat",
+    "priceGroup": "00",
+    "href": "/id/id/products/E465484-000/00?colorDisplayCode=42",
+    "color": "42",
+    "src": "/sites/uniqlo-id/images/products/E465484-000-42.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL42",
+        "colorDisplayCode": "42",
+        "colorName": "YELLOW",
+        "src": "/sites/uniqlo-id/images/products/E465484-000-42.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E465484-000-42.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL01",
+        "colorDisplayCode": "01",
+        "colorName": "OFF WHITE",
+        "src": "/sites/uniqlo-id/images/products/E465484-000-01.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E465484-000-01.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL03",
+        "colorDisplayCode": "03",
+        "colorName": "GRAY",
+        "src": "/sites/uniqlo-id/images/products/E465484-000-03.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E465484-000-03.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E465484-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E465484-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL38",
+        "colorDisplayCode": "38",
+        "colorName": "DARK BROWN",
+        "src": "/sites/uniqlo-id/images/products/E465484-000-38.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E465484-000-38.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL52",
+        "colorDisplayCode": "52",
+        "colorName": "GREEN",
+        "src": "/sites/uniqlo-id/images/products/E465484-000-52.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E465484-000-52.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL63",
+        "colorDisplayCode": "63",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E465484-000-63.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E465484-000-63.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL71",
+        "colorDisplayCode": "71",
+        "colorName": "PURPLE",
+        "src": "/sites/uniqlo-id/images/products/E465484-000-71.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E465484-000-71.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E465484-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E465484-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E465484-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E465484-000-4.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E465484-000-5.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  },
+  {
+    "carousel": 4,
+    "productId": "E491678-000",
+    "name": "Sweater Rajut 3D Rib Kerah Lebar",
+    "priceGroup": "00",
+    "href": "/id/id/products/E491678-000/00?colorDisplayCode=18",
+    "color": "18",
+    "src": "/sites/uniqlo-id/images/products/E491678-000-18.jpg",
+    "slides": [
+      {
+        "type": "main",
+        "colorCode": "COL18",
+        "colorDisplayCode": "18",
+        "colorName": "WINE",
+        "src": "/sites/uniqlo-id/images/products/E491678-000-18.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491678-000-18.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL01",
+        "colorDisplayCode": "01",
+        "colorName": "OFF WHITE",
+        "src": "/sites/uniqlo-id/images/products/E491678-000-01.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491678-000-01.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL03",
+        "colorDisplayCode": "03",
+        "colorName": "GRAY",
+        "src": "/sites/uniqlo-id/images/products/E491678-000-03.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491678-000-03.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL09",
+        "colorDisplayCode": "09",
+        "colorName": "BLACK",
+        "src": "/sites/uniqlo-id/images/products/E491678-000-09.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491678-000-09.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL34",
+        "colorDisplayCode": "34",
+        "colorName": "BROWN",
+        "src": "/sites/uniqlo-id/images/products/E491678-000-34.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491678-000-34.jpg"
+      },
+      {
+        "type": "main",
+        "colorCode": "COL68",
+        "colorDisplayCode": "68",
+        "colorName": "BLUE",
+        "src": "/sites/uniqlo-id/images/products/E491678-000-68.jpg",
+        "chip": "/sites/uniqlo-id/images/products/chips/E491678-000-68.jpg"
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491678-000-0.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491678-000-1.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491678-000-2.jpg",
+        "chip": null
+      },
+      {
+        "type": "sub",
+        "colorCode": null,
+        "colorDisplayCode": null,
+        "colorName": null,
+        "src": "/sites/uniqlo-id/images/products/sub/E491678-000-3.jpg",
+        "chip": null
+      }
+    ],
+    "isBestseller": false
+  }
+]

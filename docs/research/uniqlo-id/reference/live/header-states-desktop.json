@@ -1,0 +1,92 @@
+[
+  {
+    "scrollY": 0,
+    "cls": "navigation-header navigation-header--transparent",
+    "wrapCls": "template-base__nav-header template-base__fixed-nav-header ito-z-index-50",
+    "rect": {
+      "y": 0,
+      "h": 64
+    },
+    "wrapRect": {
+      "y": 0,
+      "h": 64
+    },
+    "transform": "none",
+    "top": "0px",
+    "position": "fixed",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)"
+  },
+  {
+    "scrollY": 120,
+    "cls": "navigation-header navigation-header--transparent",
+    "wrapCls": "template-base__nav-header template-base__fixed-nav-header ito-z-index-50",
+    "rect": {
+      "y": 0,
+      "h": 64
+    },
+    "wrapRect": {
+      "y": 0,
+      "h": 64
+    },
+    "transform": "none",
+    "top": "0px",
+    "position": "fixed",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)"
+  },
+  {
+    "scrollY": 400,
+    "cls": "navigation-header navigation-header--transparent",
+    "wrapCls": "template-base__nav-header template-base__fixed-nav-header ito-z-index-50",
+    "rect": {
+      "y": 0,
+      "h": 64
+    },
+    "wrapRect": {
+      "y": 0,
+      "h": 64
+    },
+    "transform": "none",
+    "top": "0px",
+    "position": "fixed",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)"
+  },
+  {
+    "scrollY": 900,
+    "cls": "navigation-header navigation-header--transparent",
+    "wrapCls": "template-base__nav-header template-base__fixed-nav-header ito-z-index-50",
+    "rect": {
+      "y": 0,
+      "h": 64
+    },
+    "wrapRect": {
+      "y": 0,
+      "h": 64
+    },
+    "transform": "none",
+    "top": "0px",
+    "position": "fixed",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)"
+  },
+  {
+    "scrollY": 1500,
+    "cls": "navigation-header navigation-header--transparent",
+    "wrapCls": "template-base__nav-header template-base__fixed-nav-header ito-z-index-50",
+    "rect": {
+      "y": 0,
+      "h": 64
+    },
+    "wrapRect": {
+      "y": 0,
+      "h": 64
+    },
+    "transform": "none",
+    "top": "0px",
+    "position": "fixed",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)"
+  }
+]

@@ -1,0 +1,267 @@
+{
+  "results": [
+    {
+      "name": "cookie notice visible on first visit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cookie notice closes after Terima Semua",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "consent persisted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cookie notice stays hidden after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "floating ticker visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ticker dismisses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ticker stays dismissed after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hero video autoplays",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hero video pauses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pause button switches to play label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hero video resumes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hero video tooltip shown on hover",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search overlay opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search returns matching products",
+      "pass": true,
+      "detail": "4 results for \"jeans\""
+    },
+    {
+      "name": "search closes via Batal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "menu drawer opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "menu closes via Escape",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all categories opens in category mode",
+      "pass": true,
+      "detail": "SEMUA KATEGORI"
+    },
+    {
+      "name": "product hover reveals carousel arrows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "carousel next changes product image",
+      "pass": true,
+      "detail": "/sites/uniqlo-id/images/products/E481602-000-77.jpg → /sites/uniqlo-id/images/products/E481602-000-09.jpg"
+    },
+    {
+      "name": "color chip switches product image",
+      "pass": true,
+      "detail": "/sites/uniqlo-id/images/products/E481602-000-09.jpg → /sites/uniqlo-id/images/products/E481602-000-10.jpg"
+    },
+    {
+      "name": "active color chip updates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "heart adds product to wishlist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "header wishlist count updates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "wishlist drawer lists saved product",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "wishlist item removal shows empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart drawer opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "account dialog opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "back-to-top appears after scrolling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "back-to-top scrolls to top",
+      "pass": true,
+      "detail": "scrollY=0"
+    },
+    {
+      "name": "no horizontal overflow (desktop)",
+      "pass": true,
+      "detail": "{\"sw\":1425,\"iw\":1440}"
+    },
+    {
+      "name": "no broken images (desktop)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop page height matches reverse-engineered spec (12616px)",
+      "pass": true,
+      "detail": "12616"
+    },
+    {
+      "name": "no console errors (desktop)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile cookie notice visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile shows bottom gender tabs row",
+      "pass": true,
+      "detail": "[\"WANITA\",\"PRIA\",\"ANAK\",\"BAYI\"]"
+    },
+    {
+      "name": "mobile header shows 3 icons (no wishlist)",
+      "pass": true,
+      "detail": "count=3"
+    },
+    {
+      "name": "mobile app cards visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow (mobile)",
+      "pass": true,
+      "detail": "{\"sw\":390,\"iw\":390}"
+    },
+    {
+      "name": "mobile page height matches reverse-engineered spec (12012px)",
+      "pass": true,
+      "detail": "12012"
+    },
+    {
+      "name": "mobile search filters products",
+      "pass": true,
+      "detail": "2 results"
+    },
+    {
+      "name": "mobile menu drawer opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile heart toggles wishlist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile back-to-top appears",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile back-to-top scrolls to top",
+      "pass": true,
+      "detail": "scrollY=5"
+    },
+    {
+      "name": "no console errors (mobile)",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "desktopLayout": {
+    "scrollWidth": 1425,
+    "innerWidth": 1440,
+    "scrollHeight": 12616,
+    "images": 131,
+    "brokenImages": [],
+    "videos": [
+      {
+        "readyState": 4,
+        "src": "hero-desktop.mp4"
+      },
+      {
+        "readyState": 4,
+        "src": "holiday-desktop.mp4"
+      }
+    ]
+  },
+  "mobileLayout": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 12012,
+    "tabs": [
+      "WANITA",
+      "PRIA",
+      "ANAK",
+      "BAYI"
+    ],
+    "mobileTabsDisplay": "flex",
+    "desktopTabsDisplay": "none",
+    "searchWidth": 158,
+    "iconCount": 3,
+    "appSectionVisible": true
+  }
+}
